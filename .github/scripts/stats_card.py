@@ -19,23 +19,19 @@ SOURCE = "https://streak-stats.demolab.com/"
 RADIUS = 20
 CARD = {
     "user": "anandakrishnone",
-    "mode": "weekly",
     "disable_animations": "true",
     "border_radius": RADIUS,
+    "hide_current_streak": "true",
     "hide_longest_streak": "true",
-    "card_width": 400,
+    "card_width": 240,
+    "card_height": 170,
 }
 THEMES = {
     "light": {
         "colors": {
             "background": "FFFFFF",
             "border": "D0D7DE",
-            "stroke": "D0D7DE",
-            "ring": "1A7F37",
-            "fire": "1A7F37",
-            "currStreakNum": "1F2328",
             "sideNums": "1F2328",
-            "currStreakLabel": "1A7F37",
             "sideLabels": "1F2328",
             "dates": "59636E",
         },
@@ -48,12 +44,7 @@ THEMES = {
             # a step lighter than the page, so the card sits above it
             "background": "161B22",
             "border": "30363D",
-            "stroke": "30363D",
-            "ring": "3FB950",
-            "fire": "3FB950",
-            "currStreakNum": "E6EDF3",
             "sideNums": "E6EDF3",
-            "currStreakLabel": "3FB950",
             "sideLabels": "E6EDF3",
             "dates": "9198A1",
         },
@@ -87,7 +78,7 @@ def fetch(params):
 
 
 def build(card, theme):
-    if "Total Contributions" not in card or "Week Streak" not in card:
+    if "Total Contributions" not in card:
         sys.exit("The card came back without the stats. The last published one stays up.")
     if UNSAFE.search(card):
         sys.exit("The card has unexpected content in it. Not publishing it.")
