@@ -9,7 +9,7 @@
     <img src="https://raw.githubusercontent.com/anandakrishnone/anandakrishnone/output/streak-light.svg" alt="GitHub contribution stats" width="280" height="227">
   </picture>
   <br>
-  Most of my contributions are private, but you can contact me through
+  Most of my contributions are private, but you can explore my work at <a href="https://anandakrishnone.com">anandakrishnone.com</a> or contact me through
 </p>
 
 <p align="center">
